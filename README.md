@@ -1209,7 +1209,7 @@ Contributions welcome! Priority areas:
 ### Development Setup
 ```bash
 # Fork and clone
-git clone https://github.com/YOUR_USERNAME/pit-stop-simulator.git
+git clone https://github.com/goal31121/PitStop-Sim.git
 cd pit-stop-simulator
 
 # Create feature branch
